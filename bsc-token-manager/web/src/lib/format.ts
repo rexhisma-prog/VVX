@@ -29,5 +29,7 @@ export function errorMessage(e: unknown): string {
   const anyE = e as { shortMessage?: string; message?: string; name?: string };
   if (anyE.name === "UserRejectedRequestError" || /rejected|denied/i.test(anyE.message ?? ""))
     return "Request rejected in wallet.";
+  if (anyE.name === "ProviderNotFoundError" || /provider not found/i.test(anyE.message ?? ""))
+    return "No wallet extension found in this browser. Install MetaMask (metamask.io/download) and reload, or use WalletConnect with your phone.";
   return anyE.shortMessage || anyE.message || String(e);
 }
