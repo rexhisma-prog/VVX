@@ -90,3 +90,10 @@ No company history, awards, certificates or statistics have been invented.
 
 Photography: demonstration images from Unsplash (Unsplash License), stored locally in
 `public/images/`. Replace them with the client's own renders and photos.
+
+---
+
+## BSC Token Manager
+
+This repository also contains a standalone Web3 app in [`bsc-token-manager/`](bsc-token-manager/README.md): a
+BNB Smart Chain dashboard for deploying and managing privately created BEP-20 test tokens.

@@ -1,0 +1,32 @@
+{
+  "name": "bsc-token-contracts",
+  "version": "1.0.0",
+  "description": "PrivateToken ERC-20 (OpenZeppelin) for BNB Smart Chain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "export": "hardhat compile && hardhat run scripts/export-artifact.ts",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network bscTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network bscMainnet",
+    "deploy:local": "SKIP_CONFIRM=1 hardhat run scripts/deploy.ts",
+    "node:local97": "HARDHAT_CHAIN_ID=97 hardhat node"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.11",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.28",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  },
+  "private": true
+}
